@@ -310,7 +310,7 @@
       "name": "fallpay",
       "capability": "payments",
       "url": "https://sjgant80-hub.github.io/fallpay/",
-      "desc": "Sovereign multi-rail payment receipt · Stripe+PayPal+crypto+invoice · MIT · ◊·κ=1 · prime 307"
+      "desc": "Sovereign multi-rail payment receipt · Stripe+PayPal+invoice · MIT · ◊·κ=1 · prime 307"
     },
     {
       "name": "fallpdf",
